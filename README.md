@@ -8,7 +8,7 @@ The Sega NAOMI arcade system is coming to the Analogue Pocket.
 | --- | --- |
 | **Release date** | April 17, 2027 |
 | **Platform** | Analogue Pocket (openFPGA) |
-| **Status** | Currently fully playable at full/near speed |
+| **Status** | In the works, release date set. First game already running at full speed on the Pocket. Target: fully playable at full speed. Think you can get there first? Go for it. |
 
 ## Download
 
